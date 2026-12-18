@@ -10,7 +10,7 @@ Hands-on Security Operations Center (SOC) projects focused on log analysis, dete
 ## Projects
 | # | Project | Key Skills | Status |
 |---|---|---|---|
-| 01 | [Home SOC Lab](./01-home-soc-lab) | Networking, Virtualization, Log Ingestion | In Progress |
+| 01 | [Home SOC Lab](./01-home-soc-lab) | Networking, Virtualization, Log Ingestion | completed |
 | 02 | Active Directory Attack & Detection | Windows Event IDs, Kerberoasting | Planned |
 | 03 | Sysmon Deployment & Tuning | Endpoint Telemetry, XML Configs | Planned |
 | 04 | Network Monitoring (Suricata / Zeek) | IDS/IPS, Traffic Analysis | Planned |
